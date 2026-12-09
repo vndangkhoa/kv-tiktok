@@ -1,0 +1,40 @@
+{
+  "unit": "api/routes/following.py",
+  "files": 2,
+  "fingerprint": "67114d412dddb7c7",
+  "file_sha256": {
+    "api/routes/following.py": "0f687b1775ca8b6cbbe40929aa9229aa7b9ea7ef6016b166bd74fcf9ad862461",
+    "core/playwright_manager.py": "bae2a8e8bcafab2fde828d15c048613e8870345993a4799b8247e1243982c360"
+  },
+  "closure": 2,
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": false
+  },
+  "time_zone": {
+    "TZ": "Asia/Ho_Chi_Minh"
+  },
+  "cases": 1,
+  "cases_hash": "10c8a85af0faea6a",
+  "coverage": {
+    "lines": 57,
+    "reached": 20,
+    "files": [
+      {
+        "file": "api/routes/following.py",
+        "lines": 57,
+        "reached": 20,
+        "missed": "18-22, 28-29, 39, 45-46, 48-50, 52, 58-59, 61-63, 65, 73-74, 76-78, 81, 83-84, 86-87, 89-92, 95-96, 98"
+      }
+    ]
+  },
+  "generated": 1,
+  "dropped": 0,
+  "inapplicable": 0,
+  "explored": [],
+  "runtime": {
+    "program": "python3",
+    "version": "Python 3.12.13"
+  }
+}

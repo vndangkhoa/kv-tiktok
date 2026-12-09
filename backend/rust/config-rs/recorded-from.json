@@ -1,0 +1,39 @@
+{
+  "unit": "api/routes/config.py",
+  "files": 1,
+  "fingerprint": "76ba359d30afee9e",
+  "file_sha256": {
+    "api/routes/config.py": "1b776125afc708d6c5a2022b209d6a0ed2d09d91e7074aa564faf34d9978a6fd"
+  },
+  "closure": 2,
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": false
+  },
+  "time_zone": {
+    "TZ": "Asia/Ho_Chi_Minh"
+  },
+  "cases": 10,
+  "cases_hash": "cdd0e11bb2d5ac41",
+  "coverage": {
+    "lines": 60,
+    "reached": 42,
+    "files": [
+      {
+        "file": "api/routes/config.py",
+        "lines": 60,
+        "reached": 42,
+        "missed": "43-46, 56-57, 63, 77, 79-86, 88-89"
+      }
+    ]
+  },
+  "generated": 10,
+  "dropped": 0,
+  "inapplicable": 0,
+  "explored": [],
+  "runtime": {
+    "program": "python3",
+    "version": "Python 3.12.13"
+  }
+}

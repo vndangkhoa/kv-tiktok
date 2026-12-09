@@ -1,0 +1,41 @@
+{
+  "unit": "api/routes/user.py",
+  "files": 3,
+  "fingerprint": "5a8a928af3a8ee06",
+  "file_sha256": {
+    "api/routes/user.py": "bb19a3c6620f3bbc814070cd31f318f54367568ac244f7c3ee6259e080af1355",
+    "core/playwright_manager.py": "bae2a8e8bcafab2fde828d15c048613e8870345993a4799b8247e1243982c360",
+    "core/tiktok_api_service.py": "db61e1b43b0b33a5877e29f8136360f81a4bba4ef9bba6dbf03cef7a1ed458c3"
+  },
+  "closure": 2,
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": false
+  },
+  "time_zone": {
+    "TZ": "Asia/Ho_Chi_Minh"
+  },
+  "cases": 1,
+  "cases_hash": "acb7310636a4902a",
+  "coverage": {
+    "lines": 195,
+    "reached": 61,
+    "files": [
+      {
+        "file": "api/routes/user.py",
+        "lines": 195,
+        "reached": 61,
+        "missed": "35, 38, 40-41, 44, 46-50, 54, 56-58, 60, 62, 64-67, 69-77, 80-81, 83, 91, 93-94, 97-98, 100-103, 105, 107, 119, 122, 124-125, 127-128, 131-138, 141-149, 163, 165-166, 168-169, 172-179, 182-190, 209, 212-213, 216, 218, 220, 222, 224-225, 227-230, 233, 235-237, 243, 245-249, 252, 254-258, 260-263, 265-272, 274, 276-277, 280, 282"
+      }
+    ]
+  },
+  "generated": 1,
+  "dropped": 0,
+  "inapplicable": 0,
+  "explored": [],
+  "runtime": {
+    "program": "python3",
+    "version": "Python 3.12.13"
+  }
+}

@@ -1,0 +1,15 @@
+[request]
+method = "PATCH"
+path = "/api/config"
+body = '{"proxy_mode":"thin","cache_max_mb":256}'
+
+[request.headers]
+Content-Type = "application/json"
+
+[response]
+status = 200
+optional_headers = []
+
+[response.headers]
+content-type = "application/json"
+vary = "Origin"

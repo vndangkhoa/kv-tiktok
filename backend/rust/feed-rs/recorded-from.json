@@ -1,0 +1,40 @@
+{
+  "unit": "api/routes/feed.py",
+  "files": 2,
+  "fingerprint": "d8d2b931cbe08b0c",
+  "file_sha256": {
+    "api/routes/feed.py": "cf13b05d7ce09ad4fd19c9013d8cb4bc4e57c75b43034e6bb70399d353958daf",
+    "core/playwright_manager.py": "bae2a8e8bcafab2fde828d15c048613e8870345993a4799b8247e1243982c360"
+  },
+  "closure": 2,
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": false
+  },
+  "time_zone": {
+    "TZ": "Asia/Ho_Chi_Minh"
+  },
+  "cases": 705,
+  "cases_hash": "031fa28fcad128b1",
+  "coverage": {
+    "lines": 305,
+    "reached": 72,
+    "files": [
+      {
+        "file": "api/routes/feed.py",
+        "lines": 305,
+        "reached": 72,
+        "missed": "44-45, 47-48, 51, 64, 66, 71, 77-81, 90-96, 101, 105-113, 118, 123-126, 145-146, 148-150, 152-157, 168, 170, 173-174, 176-180, 186, 192-195, 209, 213-216, 218-220, 222-225, 227-230, 233, 236, 241-247, 249-252, 254-257, 259-262, 264-265, 268, 270-271, 273-280, 282-291, 294-295, 298-302, 304-305, 307-308, 310-315, 317, 319-320, 322, 324-326, 328-334, 336-338, 340-343, 345-348, 350-353, 363-368, 370-372, 374-375, 377-381, 383-385, 387-389, 391-392, 394, 396, 410, 412-418, 421-423, 425-428, 430-433, 435-438, 440-441, 443-446, 449-452, 454-458, 461-463"
+      }
+    ]
+  },
+  "generated": 705,
+  "dropped": 0,
+  "inapplicable": 0,
+  "explored": [],
+  "runtime": {
+    "program": "python3",
+    "version": "Python 3.12.13"
+  }
+}

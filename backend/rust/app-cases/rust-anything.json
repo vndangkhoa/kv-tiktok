@@ -1,0 +1,48 @@
+{
+  "schema": "rust-anything/app-cases@1",
+  "name": "uvicorn",
+  "run": [
+    "/tmp/kv-tiktok-venv/bin/uvicorn",
+    "main:app",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "{port}"
+  ],
+  "normalize": [
+    "timestamps",
+    "uuids"
+  ],
+  "timeout_secs": 30,
+  "http": {
+    "ready_request": "GET /health"
+  },
+  "recorded": [
+    "auth-admin-check-bad",
+    "auth-admin-get-cookies-unauth",
+    "auth-admin-login-bad",
+    "auth-admin-login-ok",
+    "auth-admin-update-cookies-unauth",
+    "auth-credentials-empty",
+    "auth-credentials-save",
+    "auth-logout",
+    "auth-status-authed",
+    "auth-status-unauth",
+    "config-get",
+    "config-patch",
+    "config-restore",
+    "download-file-missing",
+    "feed-cache-clear",
+    "feed-cache-stats",
+    "following-add",
+    "following-delete",
+    "following-empty",
+    "following-feed-empty",
+    "following-list",
+    "health",
+    "user-profile-unauth",
+    "user-search-unauth",
+    "user-suggested-fallback",
+    "user-videos-unauth"
+  ]
+}

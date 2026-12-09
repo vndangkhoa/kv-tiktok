@@ -1,0 +1,63 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "api/routes/config.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "config-rs",
+  "exports": [
+    {
+      "name": "load_config",
+      "file": "api/routes/config.py",
+      "line": 39,
+      "params": [],
+      "returns": "dict",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "prints": true
+    },
+    {
+      "name": "save_config",
+      "file": "api/routes/config.py",
+      "line": 51,
+      "params": [
+        {
+          "name": "config",
+          "ts_type": "dict",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "undefined",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "prints": true
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "get_config",
+      "file": "api/routes/config.py",
+      "line": 61,
+      "reason": "decorated with `@router.get`"
+    },
+    {
+      "name": "update_config",
+      "file": "api/routes/config.py",
+      "line": 75,
+      "reason": "decorated with `@router.patch`"
+    },
+    {
+      "name": "ConfigUpdate",
+      "file": "api/routes/config.py",
+      "line": 66,
+      "reason": "class: inherits from BaseModel, public class attribute `cache_enabled`, public class attribute `cache_max_mb`, public class attribute `proxy_mode`, public class attribute `suggested_accounts`"
+    }
+  ],
+  "end_state": "scaffold"
+}

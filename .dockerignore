@@ -40,3 +40,9 @@ test-results/
 
 # Frontend build (we copy from npm build)
 frontend/node_modules/
+
+# Rust build artifacts
+backend/rust/**/target/
+backend/rust/.app-record/
+backend/rust/.rust-anything/
+backend/rust/app-cases/

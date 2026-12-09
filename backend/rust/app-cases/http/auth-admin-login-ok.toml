@@ -1,0 +1,15 @@
+[request]
+method = "POST"
+path = "/api/auth/admin-login"
+body = '{"password":"admin123"}'
+
+[request.headers]
+Content-Type = "application/json"
+
+[response]
+status = 200
+optional_headers = []
+
+[response.headers]
+content-type = "application/json"
+vary = "Origin"

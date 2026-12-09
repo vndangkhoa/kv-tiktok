@@ -1,0 +1,15 @@
+[request]
+method = "POST"
+path = "/api/auth/admin-update-cookies?token=invalid"
+body = '{"cookies":{"sessionid":"abc"}}'
+
+[request.headers]
+Content-Type = "application/json"
+
+[response]
+status = 401
+optional_headers = []
+
+[response.headers]
+content-type = "application/json"
+vary = "Origin"

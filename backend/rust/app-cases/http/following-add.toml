@@ -1,0 +1,15 @@
+[request]
+method = "POST"
+path = "/api/following"
+body = '{"username":"@ciin_rubi"}'
+
+[request.headers]
+Content-Type = "application/json"
+
+[response]
+status = 200
+optional_headers = []
+
+[response.headers]
+content-type = "application/json"
+vary = "Origin"

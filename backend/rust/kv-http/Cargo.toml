@@ -1,0 +1,11 @@
+[package]
+name = "kv-http"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "Shared rustls HTTP client crate for kv-tiktok"
+
+[dependencies]
+reqwest = { version = "0.12.4", default-features = false, features = ["rustls-tls", "json", "stream"] }
+
+[workspace]

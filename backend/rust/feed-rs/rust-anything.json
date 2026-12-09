@@ -1,0 +1,157 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "api/routes/feed.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "feed-rs",
+  "exports": [
+    {
+      "name": "get_cache_key",
+      "file": "api/routes/feed.py",
+      "line": 33,
+      "params": [
+        {
+          "name": "url",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "get_cached_path",
+      "file": "api/routes/feed.py",
+      "line": 37,
+      "params": [
+        {
+          "name": "url",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string | undefined",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "save_to_cache",
+      "file": "api/routes/feed.py",
+      "line": 55,
+      "params": [
+        {
+          "name": "url",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "source_path",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "enforce_cache_limits",
+      "file": "api/routes/feed.py",
+      "line": 68,
+      "params": [],
+      "returns": "undefined",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "prints": true
+    },
+    {
+      "name": "get_cache_stats",
+      "file": "api/routes/feed.py",
+      "line": 115,
+      "params": [],
+      "returns": "dict",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "init_cache",
+      "file": "api/routes/feed.py",
+      "line": 28,
+      "reason": "returns nothing: the recording only compares return values, so a port that does nothing would pass"
+    },
+    {
+      "name": "cleanup_old_cache",
+      "file": "api/routes/feed.py",
+      "line": 98,
+      "reason": "takes nothing and reads the clock or randomness (`time.time`): one recorded case is one moment"
+    },
+    {
+      "name": "get_feed",
+      "file": "api/routes/feed.py",
+      "line": 143,
+      "reason": "decorated with `@router.post`"
+    },
+    {
+      "name": "get_feed_simple",
+      "file": "api/routes/feed.py",
+      "line": 161,
+      "reason": "decorated with `@router.get`"
+    },
+    {
+      "name": "cache_stats",
+      "file": "api/routes/feed.py",
+      "line": 184,
+      "reason": "decorated with `@router.get`"
+    },
+    {
+      "name": "clear_cache",
+      "file": "api/routes/feed.py",
+      "line": 190,
+      "reason": "decorated with `@router.delete`"
+    },
+    {
+      "name": "proxy_video",
+      "file": "api/routes/feed.py",
+      "line": 199,
+      "reason": "decorated with `@router.get`"
+    },
+    {
+      "name": "download_cdn_video",
+      "file": "api/routes/feed.py",
+      "line": 357,
+      "reason": "async: calling it returns a coroutine, not its result"
+    },
+    {
+      "name": "thin_proxy_video",
+      "file": "api/routes/feed.py",
+      "line": 401,
+      "reason": "decorated with `@router.get`"
+    },
+    {
+      "name": "FeedRequest",
+      "file": "api/routes/feed.py",
+      "line": 137,
+      "reason": "class: inherits from BaseModel, public class attribute `credentials`"
+    }
+  ],
+  "end_state": "scaffold"
+}

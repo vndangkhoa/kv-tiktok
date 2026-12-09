@@ -1,0 +1,61 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "api/routes/following.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "following-rs",
+  "exports": [
+    {
+      "name": "load_following",
+      "file": "api/routes/following.py",
+      "line": 15,
+      "params": [],
+      "returns": "unknown[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "save_following",
+      "file": "api/routes/following.py",
+      "line": 26,
+      "reason": "returns nothing: the recording only compares return values, so a port that does nothing would pass"
+    },
+    {
+      "name": "get_following",
+      "file": "api/routes/following.py",
+      "line": 37,
+      "reason": "decorated with `@router.get`"
+    },
+    {
+      "name": "add_following",
+      "file": "api/routes/following.py",
+      "line": 43,
+      "reason": "decorated with `@router.post`"
+    },
+    {
+      "name": "remove_following",
+      "file": "api/routes/following.py",
+      "line": 56,
+      "reason": "decorated with `@router.delete`"
+    },
+    {
+      "name": "get_following_feed",
+      "file": "api/routes/following.py",
+      "line": 69,
+      "reason": "decorated with `@router.get`"
+    },
+    {
+      "name": "FollowRequest",
+      "file": "api/routes/following.py",
+      "line": 32,
+      "reason": "class: inherits from BaseModel, public class attribute `username`"
+    }
+  ],
+  "end_state": "scaffold"
+}

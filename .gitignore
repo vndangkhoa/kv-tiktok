@@ -60,3 +60,9 @@ test-results/
 # Test files
 backend/test_*.py
 
+# Rust
+backend/rust/**/target/
+backend/rust/.app-record/
+backend/rust/.rust-anything/
+backend/config.json
+

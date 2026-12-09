@@ -1,0 +1,30 @@
+# Build Stage for Frontend
+FROM --platform=linux/amd64 node:18-alpine AS frontend-build
+WORKDIR /app/frontend
+COPY frontend/package*.json ./
+RUN npm ci
+COPY frontend/ ./
+RUN npm run build
+
+# Build Stage for Pure Rust Backend
+FROM --platform=linux/amd64 rust:bookworm AS rust-build
+WORKDIR /build
+COPY backend/rust/ ./backend/rust/
+WORKDIR /build/backend/rust/app
+RUN cargo build --release --locked || cargo build --release
+
+# Minimal Runtime Stage (no Python, no Playwright, no Chromium)
+FROM --platform=linux/amd64 debian:bookworm-slim
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends ca-certificates curl \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /app
+COPY --from=rust-build /build/backend/rust/app/target/release/uvicorn /usr/local/bin/kv-tiktok
+COPY --from=frontend-build /app/frontend/dist /app/frontend/dist
+
+ENV PORT=8002
+ENV FRONTEND_DIR=/app/frontend/dist
+EXPOSE 8002
+
+CMD ["/usr/local/bin/kv-tiktok"]

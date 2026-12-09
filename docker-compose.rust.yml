@@ -1,0 +1,27 @@
+name: kv-tiktok-rust
+
+services:
+  kv-tiktok:
+    image: kv-tiktok-rust:latest
+    build:
+      context: .
+      dockerfile: Dockerfile.rust
+      platforms:
+        - linux/amd64
+    container_name: kv-tiktok
+    restart: unless-stopped
+    ports:
+      - "8002:8002"
+    volumes:
+      - ./cache:/app/cache
+      # Optional: mount pre-populated cookies file if present on host:
+      # - ./cookies.json:/app/cookies.json
+    environment:
+      - PORT=8002
+      - ADMIN_PASSWORD=admin123
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8002/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 15s

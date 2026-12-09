@@ -1,0 +1,11 @@
+[request]
+method = "GET"
+path = "/api/user/suggested?limit=10"
+
+[response]
+status = 200
+optional_headers = []
+
+[response.headers]
+content-type = "application/json"
+vary = "Origin"

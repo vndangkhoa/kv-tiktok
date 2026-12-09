@@ -1,0 +1,67 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "api/routes/user.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "user-rs",
+  "exports": [
+    {
+      "name": "get_fallback_accounts",
+      "file": "api/routes/user.py",
+      "line": 285,
+      "params": [],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "get_user_profile",
+      "file": "api/routes/user.py",
+      "line": 31,
+      "reason": "decorated with `@router.get`"
+    },
+    {
+      "name": "get_multiple_profiles",
+      "file": "api/routes/user.py",
+      "line": 87,
+      "reason": "decorated with `@router.get`"
+    },
+    {
+      "name": "get_user_videos",
+      "file": "api/routes/user.py",
+      "line": 111,
+      "reason": "decorated with `@router.get`"
+    },
+    {
+      "name": "search_videos",
+      "file": "api/routes/user.py",
+      "line": 153,
+      "reason": "decorated with `@router.get`"
+    },
+    {
+      "name": "get_suggested_accounts",
+      "file": "api/routes/user.py",
+      "line": 202,
+      "reason": "decorated with `@router.get`"
+    },
+    {
+      "name": "fetch_profiles_with_avatars",
+      "file": "api/routes/user.py",
+      "line": 240,
+      "reason": "async: calling it returns a coroutine, not its result"
+    },
+    {
+      "name": "UserProfile",
+      "file": "api/routes/user.py",
+      "line": 18,
+      "reason": "class: inherits from BaseModel, public class attribute `avatar`, public class attribute `bio`, public class attribute `followers`, public class attribute `following`, public class attribute `likes`, public class attribute `nickname`, public class attribute `username`, public class attribute `verified`"
+    }
+  ],
+  "end_state": "scaffold"
+}

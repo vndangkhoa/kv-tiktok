@@ -1,0 +1,100 @@
+{
+  "schema": "rust-anything/front-door@1",
+  "name": "uvicorn",
+  "commands": [],
+  "units": [
+    {
+      "name": "config",
+      "crate": "config-rs",
+      "path": "../config-rs",
+      "commands": [],
+      "routes": [
+        "/api/config",
+        "GET /api/auth/status",
+        "POST /api/auth/logout",
+        "POST /api/auth/credentials",
+        "POST /api/auth/admin-login",
+        "GET /api/auth/admin-check",
+        "POST /api/auth/admin-update-cookies",
+        "GET /api/auth/admin-get-cookies",
+        "POST /api/auth/login",
+        "POST /api/auth/browser-login",
+        "POST /api/auth/start-vnc",
+        "GET /api/auth/check-vnc",
+        "POST /api/auth/stop-vnc"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_CONFIG"
+    },
+    {
+      "name": "following",
+      "crate": "following-rs",
+      "path": "../following-rs",
+      "commands": [],
+      "routes": [
+        "GET /api/following",
+        "POST /api/following",
+        "DELETE /api/following/{username}",
+        "GET /api/following/feed"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_FOLLOWING"
+    },
+    {
+      "name": "user",
+      "crate": "user-rs",
+      "path": "../user-rs",
+      "commands": [],
+      "routes": [
+        "GET /api/user/profile",
+        "GET /api/user/profiles",
+        "GET /api/user/videos",
+        "GET /api/user/search",
+        "GET /api/user/suggested"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_USER"
+    },
+    {
+      "name": "feed",
+      "crate": "feed-rs",
+      "path": "../feed-rs",
+      "commands": [],
+      "routes": [
+        "GET /api/feed",
+        "POST /api/feed",
+        "GET /api/feed/cache-stats",
+        "DELETE /api/feed/cache",
+        "GET /api/feed/proxy",
+        "GET /api/feed/thin-proxy",
+        "POST /api/download",
+        "GET /api/download/file/{video_id}",
+        "GET /health",
+        "*"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_FEED"
+    }
+  ],
+  "lifted": true,
+  "kind": "http",
+  "routes": [
+    "GET /api/auth/admin-check",
+    "GET /api/auth/admin-get-cookies",
+    "POST /api/auth/admin-login",
+    "POST /api/auth/admin-update-cookies",
+    "POST /api/auth/credentials",
+    "POST /api/auth/logout",
+    "GET /api/auth/status",
+    "GET /api/config",
+    "PATCH /api/config",
+    "GET /api/download/file/nonexistent999",
+    "DELETE /api/feed/cache",
+    "GET /api/feed/cache-stats",
+    "POST /api/following",
+    "DELETE /api/following/ciin_rubi",
+    "GET /api/following",
+    "GET /api/following/feed",
+    "GET /health",
+    "GET /api/user/profile",
+    "GET /api/user/search",
+    "GET /api/user/suggested",
+    "GET /api/user/videos"
+  ]
+}

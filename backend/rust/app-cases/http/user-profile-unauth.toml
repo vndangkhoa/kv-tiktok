@@ -1,0 +1,11 @@
+[request]
+method = "GET"
+path = "/api/user/profile?username=ciin_rubi"
+
+[response]
+status = 401
+optional_headers = []
+
+[response.headers]
+content-type = "application/json"
+vary = "Origin"

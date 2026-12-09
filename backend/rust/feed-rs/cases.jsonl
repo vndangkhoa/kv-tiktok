@@ -1,0 +1,705 @@
+{"fn": "get_cache_key", "args": ["{name} has {count} items"], "ok": "669acce991280bd1b3f787c324c1d713", "post": true}
+{"fn": "get_cache_key", "args": ["ab"], "ok": "187ef4436122d1cc2f40dc2b92f0eba0", "post": true}
+{"fn": "get_cache_key", "args": ["HELLOline1\nline2"], "ok": "7afaee69a58ad2f9851d917152e222c9", "post": true}
+{"fn": "get_cache_key", "args": ["trailing."], "ok": "0ae290b9d248405aad0599ed23e487f8", "post": true}
+{"fn": "get_cache_key", "args": ["Hello World"], "ok": "b10a8db164e0754105b7a99be72e3fe5", "post": true}
+{"fn": "get_cache_key", "args": ["a.b.c"], "ok": "553f764f7b436175c0387e22b4a19213", "post": true}
+{"fn": "get_cache_key", "args": ["a"], "ok": "0cc175b9c0f1b6a831c399e269772661", "post": true}
+{"fn": "get_cache_key", "args": ["ns:key.path{name} has {count} items"], "ok": "e27672a3ca54dd5ca6a61096b1437e31", "post": true}
+{"fn": "get_cache_key", "args": ["İstanbul"], "ok": "ce941560c5a7ba9ff5cd24f5f9d75065", "post": true}
+{"fn": "get_cache_key", "args": ["emoji 👍🏽 mix"], "ok": "de96d8f55586a227242a7d60be714535", "post": true}
+{"fn": "get_cache_key", "args": ["abc"], "ok": "900150983cd24fb0d6963f7d28e17f72", "post": true}
+{"fn": "get_cache_key", "args": ["key_name-1  padded  "], "ok": "5bc6aa15823da2380e7aba737a2491d7", "post": true}
+{"fn": "get_cache_key", "args": ["日本語のテキスト{name} has {count} items"], "ok": "bf8eb702c8df414549a710b0c1f815c2", "post": true}
+{"fn": "get_cache_key", "args": ["{name} has {count} itemsa..b"], "ok": "01197dd7014299ad0143723f747e3911", "post": true}
+{"fn": "get_cache_key", "args": ["straße"], "ok": "ddc40daba2e976d4891e703081629368", "post": true}
+{"fn": "get_cache_key", "args": ["a😀b😀c"], "ok": "736463ac2d6c9270a6798890835dbb57", "post": true}
+{"fn": "get_cache_key", "args": [""], "ok": "d41d8cd98f00b204e9800998ecf8427e", "post": true}
+{"fn": "get_cache_key", "args": ["hello"], "ok": "5d41402abc4b2a76b9719d911017c592", "post": true}
+{"fn": "get_cache_key", "args": ["  padded  "], "ok": "2c10e6b3ece52c46634f659109e15fea", "post": true}
+{"fn": "get_cache_key", "args": ["😀"], "ok": "2a02eac39d716a70ecf37579185927b6", "post": true}
+{"fn": "get_cache_key", "args": ["hello world"], "ok": "5eb63bbbe01eeed093cb22bb8f5acdc3", "post": true}
+{"fn": "get_cache_key", "args": ["hello world./x/**/*.json"], "ok": "812b7c1422f184c849cb31ba65bb11dd", "post": true}
+{"fn": "get_cache_key", "args": ["src/a/b.ts"], "ok": "c098a05243db4dbc378002a6ba6a2e1e", "post": true}
+{"fn": "get_cache_key", "args": ["é"], "ok": "5526861fbb1e71a1bda6ac364310a807", "post": true}
+{"fn": "get_cache_key", "args": ["tab\tseparated"], "ok": "7747100ec73f6220617202e67b466738", "post": true}
+{"fn": "get_cache_key", "args": ["ΣΊΣΥΦΟΣ"], "ok": "2d4d9a48923c35d758504c154a332749", "post": true}
+{"fn": "get_cache_key", "args": ["日本語のテキスト"], "ok": "6161712f6b31d73e38679943c0bbea92", "post": true}
+{"fn": "get_cache_key", "args": [".leading"], "ok": "b98c6bfb17a0b278e10054c90962fb38", "post": true}
+{"fn": "get_cache_key", "args": ["HELLOünïcödé"], "ok": "3ceb1285b3bc56f662adc7ab88320565", "post": true}
+{"fn": "get_cache_key", "args": ["./x/**/*.jsonsrc/a/b.ts"], "ok": "3f1abc8009a33cd91e2c46a1bae43e1e", "post": true}
+{"fn": "get_cache_key", "args": ["./x/**/*.json"], "ok": "7902017126261bd2df5b9ab6f9aeae10", "post": true}
+{"fn": "get_cache_key", "args": ["a:b:c"], "ok": "02cc8f08398a4f3113b554e8105ebe4c", "post": true}
+{"fn": "get_cache_key", "args": ["ünïcödé"], "ok": "c122dd63912c7bdc299849963e1c5b18", "post": true}
+{"fn": "get_cache_key", "args": ["a..b"], "ok": "0c9d17c72a67182b81a102cce455774e", "post": true}
+{"fn": "get_cache_key", "args": ["ns:key.pathHello World"], "ok": "4ddd39d8b6fd22e6dfe2aa4902766e61", "post": true}
+{"fn": "get_cache_key", "args": ["Hello Worldİstanbul"], "ok": "52400b29d515bfb88eedb4938bf9cc34", "post": true}
+{"fn": "get_cache_key", "args": ["helloİstanbul"], "ok": "13e0b91c33a62ff83f2fe987bff6b10d", "post": true}
+{"fn": "get_cache_key", "args": [":"], "ok": "853ae90f0351324bd73ea615e6487517", "post": true}
+{"fn": "get_cache_key", "args": ["helloa..b"], "ok": "b385df7d2f1939f43db0cf6e10c45a17", "post": true}
+{"fn": "get_cache_key", "args": ["line1\nline2trailing."], "ok": "2a29b2d8d0702738fb295e03419e47a8", "post": true}
+{"fn": "get_cache_key", "args": ["emoji 👍🏽 mix﻿bom"], "ok": "8b4d185035271b3617586db3a1fe3f1a", "post": true}
+{"fn": "get_cache_key", "args": ["key_name-1"], "ok": "f0b9cdfd7a3bf9adc441d28e41b5762d", "post": true}
+{"fn": "get_cache_key", "args": ["HELLO"], "ok": "eb61eead90e3b899c6bcbe27ac581660", "post": true}
+{"fn": "get_cache_key", "args": ["﻿bom"], "ok": "4fa45acfff78d2b05847562a7640f90c", "post": true}
+{"fn": "get_cache_key", "args": ["😀src/a/b.ts"], "ok": "397f69621f7c476c2038caa573096906", "post": true}
+{"fn": "get_cache_key", "args": ["tab\tseparated﻿bom"], "ok": "856c7d893ae1b03c13a8e18416bc749a", "post": true}
+{"fn": "get_cache_key", "args": ["Hello Worldab"], "ok": "00ec74df7c44448250338aa2d9a831d0", "post": true}
+{"fn": "get_cache_key", "args": ["HELLO  padded  "], "ok": "e5d4318a6665746c58474fd156e80fb4", "post": true}
+{"fn": "get_cache_key", "args": ["😀a.b.c"], "ok": "694459613168dfae39d12c6a2b886958", "post": true}
+{"fn": "get_cache_key", "args": ["HELLO:"], "ok": "dcdef909f2650917a323a690017ca352", "post": true}
+{"fn": "get_cache_key", "args": ["line1\nline2"], "ok": "ee5a58024a155466b43bc559d953e018", "post": true}
+{"fn": "get_cache_key", "args": ["key_name-1tab\tseparated"], "ok": "7227ceaeae0a454574e3633efa7b5591", "post": true}
+{"fn": "get_cache_key", "args": ["src/a/b.tsns:key.path"], "ok": "57933f92991f66d9f978036a5c3cbb81", "post": true}
+{"fn": "get_cache_key", "args": ["line1\nline2﻿bom"], "ok": "c87c87afac8867cfc8d9a72b260f3084", "post": true}
+{"fn": "get_cache_key", "args": ["a:b:c:"], "ok": "39e6f0c3b0396246d06add453fe355e5", "post": true}
+{"fn": "get_cache_key", "args": ["a.b.cabc"], "ok": "2c119fe175da48e928977379c413691e", "post": true}
+{"fn": "get_cache_key", "args": ["ünïcödétrailing."], "ok": "a829c0baf74f04d48ac9e0135d6241ad", "post": true}
+{"fn": "get_cache_key", "args": ["a.b.ca.b.c"], "ok": "75eace33c2bde3856b06856a075d1c06", "post": true}
+{"fn": "get_cache_key", "args": ["aba..b"], "ok": "82de1b9acee282c253a2432d7767ab6a", "post": true}
+{"fn": "get_cache_key", "args": ["a😀b😀cİstanbul"], "ok": "b8e0f3aeb7e9c9d627f8433388ad1755", "post": true}
+{"fn": "get_cache_key", "args": ["日本語のテキスト日本語のテキスト"], "ok": "8817ad3c6d0eec98c1d0d246b32c1fec", "post": true}
+{"fn": "get_cache_key", "args": ["src/a/b.tsabc"], "ok": "317dc1d732551a5b815d5e45746d1aee", "post": true}
+{"fn": "get_cache_key", "args": ["{name} has {count} itemsHELLO"], "ok": "9258e928be8023fa4ee26fe18fd90ef9", "post": true}
+{"fn": "get_cache_key", "args": ["a:b:cΣΊΣΥΦΟΣ"], "ok": "88cff6721313b86125627f9b63a6d1b9", "post": true}
+{"fn": "get_cache_key", "args": ["abca.b.c"], "ok": "6c6b5cd04bcfd84bcd908b63ffa6f833", "post": true}
+{"fn": "get_cache_key", "args": ["ns:key.path"], "ok": "a921ae754a570825d9fa5191445a5bbe", "post": true}
+{"fn": "get_cache_key", "args": ["😀a..b"], "ok": "5895168ed3bb6cd3c1144edc4ddf9c5b", "post": true}
+{"fn": "get_cache_key", "args": ["src/a/b.tsa:b:c"], "ok": "7e2ad3658e438fa1925c4e8b4d50740b", "post": true}
+{"fn": "get_cache_key", "args": ["ΣΊΣΥΦΟΣİstanbul"], "ok": "ee947dd004604c2e5a2cb44ca7fc8c5c", "post": true}
+{"fn": "get_cache_key", "args": ["😀İstanbul"], "ok": "58a8888c763abcbf4e070a558679a6b1", "post": true}
+{"fn": "get_cache_key", "args": ["HELLOa..b"], "ok": "cefee9a783c02df05cb1b8e84996ae1d", "post": true}
+{"fn": "get_cache_key", "args": ["line1\nline2é"], "ok": "adf3e3117ceb84c8ab43f980d59054fd", "post": true}
+{"fn": "get_cache_key", "args": ["emoji 👍🏽 mixhello world"], "ok": "95096dad5fbdc9ef2d39c28ddf019ef3", "post": true}
+{"fn": "get_cache_key", "args": ["ΣΊΣΥΦΟΣHello World"], "ok": "c81cffd605560540ca0c0e5946ba0199", "post": true}
+{"fn": "get_cache_key", "args": ["HELLOtab\tseparated"], "ok": "9db371d8d33607bf6f48d16939b37f98", "post": true}
+{"fn": "get_cache_key", "args": ["a😀"], "ok": "d410b0c850c50ccef2f930307e4642cd", "post": true}
+{"fn": "get_cache_key", "args": ["{name} has {count} itemshello"], "ok": "ee77058968dc994c36204b9e62e8b2c9", "post": true}
+{"fn": "get_cache_key", "args": ["trailing.a:b:c"], "ok": "0f59556e2a0da7b467b2d1429ce17c32", "post": true}
+{"fn": "get_cache_key", "args": ["tab\tseparated./x/**/*.json"], "ok": "af47ebd72982da50fed8df323e7461bd", "post": true}
+{"fn": "get_cache_key", "args": ["hellokey_name-1"], "ok": "7c4a8339d1fb5ecf109b1438fb0e80c6", "post": true}
+{"fn": "get_cache_key", "args": ["src/a/b.tskey_name-1"], "ok": "72f523fa331cd67dfb8e68339dfa101e", "post": true}
+{"fn": "get_cache_key", "args": ["a日本語のテキスト"], "ok": "585ed323add84803c13dfae92a118012", "post": true}
+{"fn": "get_cache_key", "args": ["a.b.cline1\nline2"], "ok": "9f0045551ec372f17ec10355112e4658", "post": true}
+{"fn": "get_cache_key", "args": ["a:"], "ok": "357503986951b80e896b8616a418a4d6", "post": true}
+{"fn": "get_cache_key", "args": ["a..bHello World"], "ok": "89eda529eb20d070fb1f06aac71b5b2e", "post": true}
+{"fn": "get_cache_key", "args": ["line1\nline2HELLO"], "ok": "b6bfd8c5aea69358d079a5db22fc5c88", "post": true}
+{"fn": "get_cache_key", "args": ["helloa"], "ok": "299614d7f27cc981f3ad1f7be45c7087", "post": true}
+{"fn": "get_cache_key", "args": ["src/a/b.tsünïcödé"], "ok": "0ebe57c5a38404b2952d35d5206f2f55", "post": true}
+{"fn": "get_cache_key", "args": ["hello worldtab\tseparated"], "ok": "3271528a44f9187fa89407bd8441718f", "post": true}
+{"fn": "get_cache_key", "args": ["hello  padded  "], "ok": "776c939821a9f83059476f4160c4120f", "post": true}
+{"fn": "get_cache_key", "args": ["﻿bom﻿bom"], "ok": "88d7947937b6a65b06b57a92df3d3534", "post": true}
+{"fn": "get_cache_key", "args": ["src/a/b.ts{name} has {count} items"], "ok": "40b6c70b86dbb3dae21cb5a17e94e345", "post": true}
+{"fn": "get_cache_key", "args": ["Hello Worldkey_name-1"], "ok": "c250d7c738544b0ccfc66074cf4eddd3", "post": true}
+{"fn": "get_cache_key", "args": ["ünïcödéΣΊΣΥΦΟΣ"], "ok": "a8197f338ef66992d1847eb2a6af15e2", "post": true}
+{"fn": "get_cache_key", "args": ["HELLOhello"], "ok": "b4fe740ff5dd9c535ba0f616550e2371", "post": true}
+{"fn": "get_cache_key", "args": ["日本語のテキストa😀b😀c"], "ok": "13f3aaf1e1e3c925192ef4b3b1515ea3", "post": true}
+{"fn": "get_cache_key", "args": ["abstraße"], "ok": "fd30ec7cdd13326afc180e85f9e5c0bc", "post": true}
+{"fn": "get_cache_key", "args": ["trailing.é"], "ok": "b3b1817146acf225150bd064944ce8f8", "post": true}
+{"fn": "get_cache_key", "args": ["  padded  :"], "ok": "54a2e36e015b0405158a1b2024b5d0e1", "post": true}
+{"fn": "get_cache_key", "args": ["helloemoji 👍🏽 mix"], "ok": "e47c1e45ab313ff10fe47b27d7b94165", "post": true}
+{"fn": "get_cache_key", "args": ["ΣΊΣΥΦΟΣline1\nline2"], "ok": "ed504a91552957608759ce93f54c9729", "post": true}
+{"fn": "get_cache_key", "args": ["ΣΊΣΥΦΟΣemoji 👍🏽 mix"], "ok": "c4c1f262387bb5fdd700d9ee5f622775", "post": true}
+{"fn": "get_cache_key", "args": ["key_name-1{name} has {count} items"], "ok": "ccf346279aec8f477613e4613af83e78", "post": true}
+{"fn": "get_cache_key", "args": ["a..ba..b"], "ok": "613438f00d79c242ef52bc3f978e4d19", "post": true}
+{"fn": "get_cache_key", "args": ["key_name-1﻿bom"], "ok": "c20bea35ac0c0e244056b7cb298cc68c", "post": true}
+{"fn": "get_cache_key", "args": ["﻿bom{name} has {count} items"], "ok": "2ffaead0b2c251bf49410f0ce67aafd0", "post": true}
+{"fn": "get_cache_key", "args": [".leadingsrc/a/b.ts"], "ok": "ee67a4b1502d30aa38cdc7974f99c685", "post": true}
+{"fn": "get_cache_key", "args": ["HELLOkey_name-1"], "ok": "3ad774eb6e6aefa08c723e1b0bdf94fc", "post": true}
+{"fn": "get_cache_key", "args": ["abchello"], "ok": "d76051e1dae76d1f309598102df58d84", "post": true}
+{"fn": "get_cache_key", "args": ["emoji 👍🏽 mix.leading"], "ok": "5336bb68dd24a1f1adcaefce4ca4cbff", "post": true}
+{"fn": "get_cache_key", "args": ["HELLOab"], "ok": "3870eda553ca9e2dc3a4f0151c00ed98", "post": true}
+{"fn": "get_cache_key", "args": ["a😀b😀c.leading"], "ok": "fe2d72ef23232ac1bb9bf9af1a09faaf", "post": true}
+{"fn": "get_cache_key", "args": ["ns:key.pathkey_name-1"], "ok": "09c74e2d237e12c899d1761563d5c2ed", "post": true}
+{"fn": "get_cache_key", "args": ["😀a:b:c"], "ok": "d71b5de995fcfeccade4204590ed100a", "post": true}
+{"fn": "get_cache_key", "args": [".leadingé"], "ok": "e4ffe582cd1bee9cdaae69be24d7423d", "post": true}
+{"fn": "get_cache_key", "args": ["  padded  a😀b😀c"], "ok": "629d71d0c37d98a6eb28002e6f4cce1b", "post": true}
+{"fn": "get_cache_key", "args": ["Hello Worldünïcödé"], "ok": "878ef4fb3c2870c33cced53c826e09cd", "post": true}
+{"fn": "get_cache_key", "args": ["./x/**/*.jsonhello"], "ok": "45461d6e9c663b6ff86589c1813f7e3c", "post": true}
+{"fn": "get_cache_key", "args": ["./x/**/*.jsonhello world"], "ok": "4cbbce51ecfee49c79c966b15fdb6c45", "post": true}
+{"fn": "get_cache_key", "args": ["abhello"], "ok": "69102f689bf714f58ac6c17082930c10", "post": true}
+{"fn": "get_cache_key", "args": ["  padded    padded  "], "ok": "7f2b7f3baa1149f5d0b57bfd35beb42d", "post": true}
+{"fn": "get_cache_key", "args": ["ns:key.pathİstanbul"], "ok": "83909e26ccc671f3740cd4f7f5a85697", "post": true}
+{"fn": "get_cache_key", "args": ["😀emoji 👍🏽 mix"], "ok": "3206e6f6e29ebe4c1c228fdc3dbb448e", "post": true}
+{"fn": "get_cache_key", "args": ["aİstanbul"], "ok": "fb66417df13f20a379f78af2b2028412", "post": true}
+{"fn": "get_cache_key", "args": ["line1\nline2abc"], "ok": "71d49bca433cc91bce338331f6483550", "post": true}
+{"fn": "get_cache_key", "args": ["  padded  key_name-1"], "ok": "a09b797bf1ab372d456608efce977296", "post": true}
+{"fn": "get_cache_key", "args": ["a:b:cHello World"], "ok": "3a7bc5b1a99c2a811a6d58044a7c7a2e", "post": true}
+{"fn": "get_cache_key", "args": ["a{name} has {count} items"], "ok": "5098a2802dafa1224d49a0be28b1b8ca", "post": true}
+{"fn": "get_cache_key", "args": ["a..ba😀b😀c"], "ok": "00368ac75dd94bdd68e5d1c55dff105f", "post": true}
+{"fn": "get_cache_key", "args": ["日本語のテキストΣΊΣΥΦΟΣ"], "ok": "e93a2543ff7bb24ed87524844a346b0b", "post": true}
+{"fn": "get_cache_key", "args": ["tab\tseparateda😀b😀c"], "ok": "9e84c1f6e0e398a38c8d96ce43c11b1b", "post": true}
+{"fn": "get_cache_key", "args": ["src/a/b.ts日本語のテキスト"], "ok": "ffd14c2820c9f73305ff8b76af33f957", "post": true}
+{"fn": "get_cache_key", "args": ["a..b﻿bom"], "ok": "804845eaaf7dd9779ac4c504dc7942e2", "post": true}
+{"fn": "get_cache_key", "args": ["😀HELLO"], "ok": "a2a22bdda395ea480636fd4e724aa293", "post": true}
+{"fn": "get_cache_key", "args": ["İstanbul😀"], "ok": "b6637618c5f52c935a1243f422c9553f", "post": true}
+{"fn": "get_cache_key", "args": ["helloabc"], "ok": "27426ed775bed2394cdde239d4e432a0", "post": true}
+{"fn": "get_cache_key", "args": ["key_name-1straße"], "ok": "0040cf2be9c4c9b2fd65e4a8888e109a", "post": true}
+{"fn": "get_cache_key", "args": ["a:b:cünïcödé"], "ok": "12cf4b2cca23463aa382b4b25c6b9142", "post": true}
+{"fn": "get_cache_key", "args": ["key_name-1a..b"], "ok": "49fe4a831185fd93ab381f5dad2a71be", "post": true}
+{"fn": "get_cache_key", "args": ["./x/**/*.json:"], "ok": "099f4a63a76060cabff16fb2f9dbdec6", "post": true}
+{"fn": "get_cache_key", "args": ["trailing.abc"], "ok": "eea8c1a06db885b6578bfd5320546026", "post": true}
+{"fn": "get_cache_key", "args": ["{name} has {count} items  padded  "], "ok": "aa23181932c5e305c3ac6492ad5a6f86", "post": true}
+{"fn": "get_cache_key", "args": ["  padded  .leading"], "ok": "5667506820cc563503ff74c1abc910b8", "post": true}
+{"fn": "get_cache_key", "args": ["{name} has {count} itemsé"], "ok": "fb1ef509599d8e2cec9522f5ee64dd1f", "post": true}
+{"fn": "get_cache_key", "args": ["日本語のテキストünïcödé"], "ok": "e2ea7a924b9ec5002c55f86ad3e6abfb", "post": true}
+{"fn": "get_cache_key", "args": ["abünïcödé"], "ok": "ee5fa77a22f01e09b62c739b7fd271f6", "post": true}
+{"fn": "get_cache_key", "args": ["İstanbula.b.c"], "ok": "5f7047d91630d08ee7362c266c93181e", "post": true}
+{"fn": "get_cache_key", "args": ["a:b:c﻿bom"], "ok": "0e578d39196c2b686c32025bdc27faa4", "post": true}
+{"fn": "get_cache_key", "args": ["İstanbul﻿bom"], "ok": "c5a0ed773f38d8800fce0779c4bdf591", "post": true}
+{"fn": "get_cache_key", "args": [".leadinga😀b😀c"], "ok": "c9693a498f46b4549781aba4fcf0016e", "post": true}
+{"fn": "get_cache_key", "args": [":日本語のテキスト"], "ok": "5fb4d0db9d5ad21f3cbe3cafd057c749", "post": true}
+{"fn": "get_cache_key", "args": ["abc日本語のテキスト"], "ok": "190c5b4247ce6ee1e863448090680b11", "post": true}
+{"fn": "get_cache_key", "args": ["HELLOsrc/a/b.ts"], "ok": "c81971cab4cf7da87ce37b8932adb2e8", "post": true}
+{"fn": "get_cache_key", "args": ["ünïcödé😀"], "ok": "ca91d7c6430ba775a2e4341323f1288d", "post": true}
+{"fn": "get_cache_key", "args": ["src/a/b.tstrailing."], "ok": "1fa68f4935ef78e80fa372252a8dd320", "post": true}
+{"fn": "get_cache_key", "args": ["a😀b😀c{name} has {count} items"], "ok": "326523aca3572f55216efdd352d7995f", "post": true}
+{"fn": "get_cache_key", "args": ["abcstraße"], "ok": "3eaa7e833c308793c62b2bb0aafd0178", "post": true}
+{"fn": "get_cache_key", "args": ["ΣΊΣΥΦΟΣünïcödé"], "ok": "5b4ff68f0a8c614c9048e8a4eb5780da", "post": true}
+{"fn": "get_cache_key", "args": [".leadingemoji 👍🏽 mix"], "ok": "756b85488852d05b55660c932ce87532", "post": true}
+{"fn": "get_cache_key", "args": [":a..b"], "ok": "2a18de8f31933c25626ee90da3b24dd0", "post": true}
+{"fn": "get_cache_key", "args": ["﻿bomtrailing."], "ok": "921964c1d2563fa1cedb07045050e51a", "post": true}
+{"fn": "get_cache_key", "args": ["日本語のテキスト﻿bom"], "ok": "ed9614bf0277e34e5853e5c65b9e06a9", "post": true}
+{"fn": "get_cache_key", "args": ["trailing.straße"], "ok": "8a43b0daa93f968b2921f5ef3e50dd29", "post": true}
+{"fn": "get_cache_key", "args": ["日本語のテキストhello world"], "ok": "6abbefb48c09c33d99249523d8b2c106", "post": true}
+{"fn": "get_cache_key", "args": ["﻿boma"], "ok": "02030c2e10654a3d88b17172983d6849", "post": true}
+{"fn": "get_cache_key", "args": ["a..bstraße"], "ok": "608a9259ef499581a5e59b7fe55f8b54", "post": true}
+{"fn": "get_cache_key", "args": ["a😀b😀ctrailing."], "ok": "65ea8fbe90448577ec7bcbc5752503da", "post": true}
+{"fn": "get_cache_key", "args": ["./x/**/*.jsona😀b😀c"], "ok": "500f9541324949bacf5c39dd2ef1f822", "post": true}
+{"fn": "get_cache_key", "args": [":hello world"], "ok": "a1f6aef375878f6ad666781069675d5b", "post": true}
+{"fn": "get_cache_key", "args": ["./x/**/*.jsonünïcödé"], "ok": "185e1c7687cab97bcc8d713d4ee01892", "post": true}
+{"fn": "get_cache_key", "args": ["abchello world"], "ok": "32bf128a09853bbf81c1096f6adec9f9", "post": true}
+{"fn": "get_cache_key", "args": ["{name} has {count} items日本語のテキスト"], "ok": "cdefd39bc5229bc72839ceff33b9c063", "post": true}
+{"fn": "get_cache_key", "args": [":ΣΊΣΥΦΟΣ"], "ok": "02a63d88ab0ceeb90e73281723e02674", "post": true}
+{"fn": "get_cache_key", "args": ["straßekey_name-1"], "ok": "1bcbd6cca028bceeaaeff2ea540d226a", "post": true}
+{"fn": "get_cache_key", "args": ["﻿boma:b:c"], "ok": "c98fa924bbe569843c3a97ba4babef56", "post": true}
+{"fn": "get_cache_key", "args": ["abcab"], "ok": "62f0032f39cad26e7b8b7e5b50df85b0", "post": true}
+{"fn": "get_cache_key", "args": ["ünïcödéline1\nline2"], "ok": "d1a628b70bed5f3e42d003216b40fa30", "post": true}
+{"fn": "get_cache_key", "args": ["Hello World日本語のテキスト"], "ok": "a6664c0d53380afa58b5464e8a918f43", "post": true}
+{"fn": "get_cache_key", "args": ["ΣΊΣΥΦΟΣa.b.c"], "ok": "6a78bef3edf9b73f8c1e854fa10c80d5", "post": true}
+{"fn": "get_cache_key", "args": ["{name} has {count} itemsa"], "ok": "9bb8f42373562e5c7aea596ba03adef2", "post": true}
+{"fn": "get_cache_key", "args": ["éHELLO"], "ok": "539e4bef0de386b538774259fdab2074", "post": true}
+{"fn": "get_cache_key", "args": ["line1\nline2straße"], "ok": "26525c469de563d5cf10c56c2c5ff176", "post": true}
+{"fn": "get_cache_key", "args": ["a..btrailing."], "ok": "6ba1cca879742fd89555a992af5766c2", "post": true}
+{"fn": "get_cache_key", "args": ["  padded  日本語のテキスト"], "ok": "3cff6ea85156bfda15bca517925f851c", "post": true}
+{"fn": "get_cache_key", "args": ["a.b.ca:b:c"], "ok": "d42e0bc281344d0ed26178236b01f6e3", "post": true}
+{"fn": "get_cache_key", "args": ["emoji 👍🏽 mixtab\tseparated"], "ok": "28b1034be6d68b4f21f31fbf2519187a", "post": true}
+{"fn": "get_cache_key", "args": ["trailing.İstanbul"], "ok": "8d81155a1c53c97d10ecf1c762fc8754", "post": true}
+{"fn": "get_cache_key", "args": ["日本語のテキストa.b.c"], "ok": "dedd80378f11e1d230ef845ae241ef16", "post": true}
+{"fn": "get_cache_key", "args": [".leadingkey_name-1"], "ok": "8162ea16a30a6b51adcacb808abe2ff7", "post": true}
+{"fn": "get_cache_key", "args": ["  padded  hello"], "ok": "af46c8203f7edf3d1cd17873279ee0e3", "post": true}
+{"fn": "get_cache_key", "args": ["İstanbulline1\nline2"], "ok": "8d35d4b4b56203bab9729d9bd2810693", "post": true}
+{"fn": "get_cache_key", "args": [".leading日本語のテキスト"], "ok": "29004cf172b25a3438a021290212530c", "post": true}
+{"fn": "get_cache_key", "args": ["😀ns:key.path"], "ok": "b8093b93a7b79cf1a4cea3a5919b725b", "post": true}
+{"fn": "get_cache_key", "args": ["hellotrailing."], "ok": "8ee398b57b1804f269fa4e610976a6fd", "post": true}
+{"fn": "get_cache_key", "args": ["emoji 👍🏽 mixİstanbul"], "ok": "42a4ab30ebe562d6c61ec320acee41b6", "post": true}
+{"fn": "get_cache_key", "args": ["hellohello world"], "ok": "9f083d4e474d93914f366d8f97d69f77", "post": true}
+{"fn": "get_cache_key", "args": ["a😀b😀cemoji 👍🏽 mix"], "ok": "e20f8acd7cdb9714aeffc6fd40ea4c6a", "post": true}
+{"fn": "get_cache_key", "args": ["éstraße"], "ok": "0ad7ec35ad71cd9f88a62a5a67f7f214", "post": true}
+{"fn": "get_cache_key", "args": ["ΣΊΣΥΦΟΣ{name} has {count} items"], "ok": "66d9c254219ccb3f3fb156585613b1a5", "post": true}
+{"fn": "get_cache_key", "args": ["  padded  ab"], "ok": "233cdc19c9c2b6df59a556c264aebc04", "post": true}
+{"fn": "get_cache_key", "args": ["héllo wörld"], "ok": "ed0c22cc110ede12327851863c078138", "post": true}
+{"fn": "get_cache_key", "args": ["👍🏽 thumbs"], "ok": "362fab40c644c05fdb28f967b297e567", "post": true}
+{"fn": "get_cache_key", "args": ["日本語"], "ok": "00110af8b4393ef3f72c50be5b332bec", "post": true}
+{"fn": "get_cache_key", "args": ["ılık ırmak"], "ok": "15a02cd7f2320a7e8bd1106b5d444ec5", "post": true}
+{"fn": "get_cache_key", "args": ["👨‍👩‍👧 family"], "ok": "de387a2ed9747cb23e705fc287051781", "post": true}
+{"fn": "get_cache_key", "args": ["a b"], "ok": "7570c04097240e0563415b8d354c4607", "post": true}
+{"fn": "get_cache_key", "args": ["a😀b"], "ok": "186ca4f1a2d2ac0d5381177c6719713b", "post": true}
+{"fn": "get_cache_key", "args": ["a²b x½ y①"], "ok": "2f271737f2c9fff92f5716ac6f334de4", "post": true}
+{"fn": "get_cache_key", "args": ["aⅠb Ⅻ"], "ok": "97b93681824e8e8057e2a23aa4cd912a", "post": true}
+{"fn": "get_cache_key", "args": ["a𐐀b 𝐀bc"], "ok": "3534c10d1c653451ede90cb1c1503176", "post": true}
+{"fn": "get_cache_key", "args": ["कि ٣٤"], "ok": "116d5666fd2171725e54db1164fb5c7c", "post": true}
+{"fn": "get_cache_key", "args": ["Iı İi"], "ok": "8903a813c704f11c17d17fb5511eac13", "post": true}
+{"fn": "get_cache_key", "args": ["K K k"], "ok": "3c6884622aa433077c0133e76339f28a", "post": true}
+{"fn": "get_cache_key", "args": ["ſ s S"], "ok": "680e9940a5eb903e0b52aaeba660ff10", "post": true}
+{"fn": "get_cache_key", "args": ["x‍y 👨‍👩‍👧"], "ok": "10530260c38c82b4794dff276612592d", "post": true}
+{"fn": "get_cache_key", "args": ["a b c　d"], "ok": "88f91c4ffaed4a3e28936d474ac033bf", "post": true}
+{"fn": "get_cache_key", "args": ["١٢٣ ٤٥"], "ok": "33122ba68d82ac15ee24f48d329c0a4d", "post": true}
+{"fn": "get_cache_key", "args": ["𝟘𝟙 ²³"], "ok": "0354786e97bfbb88782d77c25db2021d", "post": true}
+{"fn": "get_cache_key", "args": ["snake_case foo-bar o'neil"], "ok": "34094814888d1ec5ecee508a022116bd", "post": true}
+{"fn": "get_cache_key", "args": ["ǅungla Ǆ"], "ok": "d60cd96924e1accfd2bac00b891189e6", "post": true}
+{"fn": "get_cache_key", "args": ["one\r\ntwo threefour"], "ok": "20e807e36087285a953d63cb8ef6cdc7", "post": true}
+{"fn": "get_cache_key", "args": ["café café"], "ok": "40d2a0bb4f791108c965976f82c0858a", "post": true}
+{"fn": "get_cache_key", "args": ["ΣΑΣ σας ς"], "ok": "522f73e7ab40cfc2447355710f9a96ed", "post": true}
+{"fn": "get_cached_path", "args": ["{name} has {count} items"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["hello"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["hello world"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a..b"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["Hello World"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["{name} has {count} items日本語のテキスト"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["ns:key.path"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["﻿bom"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": [""], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a.b.c"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["hello world.leading"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["emoji 👍🏽 mix:"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["abc"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["日本語のテキスト"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a:b:c"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["éhello"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["İstanbul"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["tab\tseparated"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["straße"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": [".leading"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a.b.ca..b"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["ünïcödé"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a😀b😀c"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["😀"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["src/a/b.ts"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["key_name-1"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["hello worlda..b"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["HELLOtab\tseparated"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a..bΣΊΣΥΦΟΣ"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": [":﻿bom"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["abcΣΊΣΥΦΟΣ"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["trailing.İstanbul"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["ΣΊΣΥΦΟΣab"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["./x/**/*.jsonhello"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["hello:"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["./x/**/*.json"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["ab.leading"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": [":"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["emoji 👍🏽 mix.leading"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["emoji 👍🏽 mix"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["HELLO"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["ab"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["é"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["trailing."], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["line1\nline2"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["ΣΊΣΥΦΟΣ﻿bom"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["ΣΊΣΥΦΟΣ"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["./x/**/*.jsonkey_name-1"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["﻿bom.leading"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["HELLOa..b"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["key_name-1abc"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["emoji 👍🏽 mixé"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["  padded  .leading"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["HELLOHello World"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["ns:key.patha"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["src/a/b.tsa😀b😀c"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["Hello World日本語のテキスト"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["{name} has {count} itemsemoji 👍🏽 mix"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a.b.cünïcödé"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["ünïcödékey_name-1"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["./x/**/*.jsona😀b😀c"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["abcHELLO"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["key_name-1日本語のテキスト"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["HELLOkey_name-1"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["line1\nline2{name} has {count} items"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["😀😀"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["hellostraße"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["hellohello world"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a😀b😀ca"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["  padded  a.b.c"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["line1\nline2abc"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["hello worldkey_name-1"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["日本語のテキストhello"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["straßetab\tseparated"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["hello😀"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["trailing.key_name-1"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["tab\tseparatedtab\tseparated"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["trailing.straße"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["straße.leading"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["trailing.日本語のテキスト"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": [".leadingé"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["hello worldHELLO"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["helloa:b:c"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["hello worldünïcödé"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["emoji 👍🏽 mix./x/**/*.json"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a..b.leading"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["hello world./x/**/*.json"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a:b:ckey_name-1"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["﻿bom./x/**/*.json"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a:b:c:"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["Hello Worldİstanbul"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": [".leadingab"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["  padded  "], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["  padded  hello world"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a.b.cline1\nline2"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a:b:chello world"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["ünïcödé:"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["İstanbul.leading"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["HELLOa"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["Hello Worlda"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["HELLOns:key.path"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["HELLOhello"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["abchello"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["😀line1\nline2"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["﻿bomstraße"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": [":{name} has {count} items"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["﻿bomline1\nline2"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["tab\tseparated:"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["abemoji 👍🏽 mix"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a:b:csrc/a/b.ts"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["src/a/b.tsstraße"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["aİstanbul"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["key_name-1a😀b😀c"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["trailing.é"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["İstanbul日本語のテキスト"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["aa.b.c"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a.b.ca😀b😀c"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["{name} has {count} itemsé"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["﻿bomab"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["abab"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["😀src/a/b.ts"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["src/a/b.ts﻿bom"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["é﻿bom"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["./x/**/*.jsonns:key.path"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["HELLOa:b:c"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": [".leadingünïcödé"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a:b:cab"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["emoji 👍🏽 mixİstanbul"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["  padded  ns:key.path"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["line1\nline2ΣΊΣΥΦΟΣ"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a.b.cHello World"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["abtrailing."], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["ünïcödéns:key.path"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["abca😀b😀c"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["  padded  😀"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["Hello World{name} has {count} items"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["日本語のテキストHELLO"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["emoji 👍🏽 mixstraße"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a.b.csrc/a/b.ts"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": [":ünïcödé"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["﻿boma😀b😀c"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["aba..b"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": [":a😀b😀c"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a:b:cİstanbul"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["é{name} has {count} items"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["  padded    padded  "], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": [".leadinghello"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["trailing.Hello World"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["😀emoji 👍🏽 mix"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a😀b😀c﻿bom"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["ΣΊΣΥΦΟΣΣΊΣΥΦΟΣ"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["key_name-1HELLO"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": [".leadingtrailing."], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["key_name-1emoji 👍🏽 mix"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a.leading"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["日本語のテキストns:key.path"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["abé"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["éHELLO"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["ünïcödésrc/a/b.ts"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["ΣΊΣΥΦΟΣİstanbul"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["﻿bomsrc/a/b.ts"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["tab\tseparatedHello World"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["ns:key.pathHELLO"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["İstanbulns:key.path"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["hello worlda:b:c"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["日本語のテキスト😀"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["ns:key.pathİstanbul"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a..b:"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["ΣΊΣΥΦΟΣ日本語のテキスト"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["hello worldns:key.path"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["Hello World😀"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["ab﻿bom"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["Hello Worldabc"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a.b.c{name} has {count} items"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["{name} has {count} itemsline1\nline2"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["ns:key.path  padded  "], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["ns:key.path😀"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["日本語のテキストHello World"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["key_name-1trailing."], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a..bns:key.path"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a..bİstanbul"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["  padded  Hello World"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["ns:key.pathé"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["ns:key.pathns:key.path"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["abc:"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["ünïcödé  padded  "], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a..b日本語のテキスト"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["./x/**/*.json﻿bom"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["ünïcödéa:b:c"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["日本語のテキストΣΊΣΥΦΟΣ"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["trailing.hello world"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": [":ab"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["ΣΊΣΥΦΟΣstraße"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["ünïcödéemoji 👍🏽 mix"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["hello worldline1\nline2"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["Hello Worldns:key.path"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["😀a:b:c"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a.b.cabc"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["HELLOΣΊΣΥΦΟΣ"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["héllo wörld"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["👍🏽 thumbs"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["日本語"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["ılık ırmak"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["👨‍👩‍👧 family"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a b"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a😀b"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a²b x½ y①"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["aⅠb Ⅻ"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a𐐀b 𝐀bc"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["कि ٣٤"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["Iı İi"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["K K k"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["ſ s S"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["x‍y 👨‍👩‍👧"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["a b c　d"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["١٢٣ ٤٥"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["𝟘𝟙 ²³"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["snake_case foo-bar o'neil"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["ǅungla Ǆ"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["one\r\ntwo threefour"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["café café"], "ok": null, "post": true}
+{"fn": "get_cached_path", "args": ["ΣΑΣ σας ς"], "ok": null, "post": true}
+{"fn": "save_to_cache", "args": ["a..b", "straßens:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßens:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["a..b", ""], "error": "FileNotFoundError: [Errno 2] No such file or directory: ''", "post": true}
+{"fn": "save_to_cache", "args": ["abc", "tab\tseparated"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'tab\\tseparated'", "post": true}
+{"fn": "save_to_cache", "args": ["a😀b", "a😀b😀c"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a😀b😀c'", "post": true}
+{"fn": "save_to_cache", "args": ["key_name-1", "ab"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ab'", "post": true}
+{"fn": "save_to_cache", "args": ["line1\nline2hello world", "ΣΊΣΥΦΟΣ"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ΣΊΣΥΦΟΣ'", "post": true}
+{"fn": "save_to_cache", "args": [":a.b.c", "a"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a'", "post": true}
+{"fn": "save_to_cache", "args": ["{name} has {count} items", "ab"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ab'", "post": true}
+{"fn": "save_to_cache", "args": ["E", "line1\nline2"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'line1\\nline2'", "post": true}
+{"fn": "save_to_cache", "args": ["l", "hello"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'hello'", "post": true}
+{"fn": "save_to_cache", "args": ["straßeHELLO", "./x/**/*.json"], "error": "FileNotFoundError: [Errno 2] No such file or directory: './x/**/*.json'", "post": true}
+{"fn": "save_to_cache", "args": ["ns:key.path", "src/a/b.ts"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'src/a/b.ts'", "post": true}
+{"fn": "save_to_cache", "args": [".leading", "ing"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ing'", "post": true}
+{"fn": "save_to_cache", "args": ["*.JS", "./x/**/*.json"], "error": "FileNotFoundError: [Errno 2] No such file or directory: './x/**/*.json'", "post": true}
+{"fn": "save_to_cache", "args": ["HELLO", "HELLO"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'HELLO'", "post": true}
+{"fn": "save_to_cache", "args": ["ab", "b"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'b'", "post": true}
+{"fn": "save_to_cache", "args": ["a.b.cline1\nline2", "line1\nline2"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'line1\\nline2'", "post": true}
+{"fn": "save_to_cache", "args": ["src/a/b.ts", "a.b.ctrailing."], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a.b.ctrailing.'", "post": true}
+{"fn": "save_to_cache", "args": ["  padded  ", "src/a/b.ts"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'src/a/b.ts'", "post": true}
+{"fn": "save_to_cache", "args": ["hello", "./x/**/*.json"], "error": "FileNotFoundError: [Errno 2] No such file or directory: './x/**/*.json'", "post": true}
+{"fn": "save_to_cache", "args": ["tab\tseparated./x/**/*.json", "HELLO"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'HELLO'", "post": true}
+{"fn": "save_to_cache", "args": ["hello world", "emoji 👍🏽 mix"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'emoji 👍🏽 mix'", "post": true}
+{"fn": "save_to_cache", "args": ["abünïcödé", "CÖD"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'CÖD'", "post": true}
+{"fn": "save_to_cache", "args": [".leadinghello", ":"], "error": "FileNotFoundError: [Errno 2] No such file or directory: ':'", "post": true}
+{"fn": "save_to_cache", "args": ["a..b", "{name} has {count} items"], "error": "FileNotFoundError: [Errno 2] No such file or directory: '{name} has {count} items'", "post": true}
+{"fn": "save_to_cache", "args": ["", "a"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a'", "post": true}
+{"fn": "save_to_cache", "args": ["s", "İstanbul{name} has {count} items"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'İstanbul{name} has {count} items'", "post": true}
+{"fn": "save_to_cache", "args": ["ünïcödé", "tab\tseparated"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'tab\\tseparated'", "post": true}
+{"fn": "save_to_cache", "args": ["n", "İstanbul"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'İstanbul'", "post": true}
+{"fn": "save_to_cache", "args": ["é", "key_name-1"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'key_name-1'", "post": true}
+{"fn": "save_to_cache", "args": ["s", "İstanbul"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'İstanbul'", "post": true}
+{"fn": "save_to_cache", "args": ["ns:key.path", ".leading"], "error": "FileNotFoundError: [Errno 2] No such file or directory: '.leading'", "post": true}
+{"fn": "save_to_cache", "args": ["abc", "a😀b😀c"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a😀b😀c'", "post": true}
+{"fn": "save_to_cache", "args": ["İstanbul", "a..b"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a..b'", "post": true}
+{"fn": "save_to_cache", "args": ["a:b:c", "a"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a'", "post": true}
+{"fn": "save_to_cache", "args": ["abca:b:c", "ünïcödé"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ünïcödé'", "post": true}
+{"fn": "save_to_cache", "args": ["😀Hello World", "İstanbul"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'İstanbul'", "post": true}
+{"fn": "save_to_cache", "args": ["key_name-1", "İstanbul"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'İstanbul'", "post": true}
+{"fn": "save_to_cache", "args": ["ΣΊΣΥΦΟΣ", ""], "error": "FileNotFoundError: [Errno 2] No such file or directory: ''", "post": true}
+{"fn": "save_to_cache", "args": ["😀", "😀"], "error": "FileNotFoundError: [Errno 2] No such file or directory: '😀'", "post": true}
+{"fn": "save_to_cache", "args": ["trailing.", "ailin"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ailin'", "post": true}
+{"fn": "save_to_cache", "args": ["  padded  ", "line1\nline2"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'line1\\nline2'", "post": true}
+{"fn": "save_to_cache", "args": ["a😀b😀c", "HELLO"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'HELLO'", "post": true}
+{"fn": "save_to_cache", "args": ["./x/**/*.json日本語のテキスト", "キスト"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'キスト'", "post": true}
+{"fn": "save_to_cache", "args": [".leading", ""], "error": "FileNotFoundError: [Errno 2] No such file or directory: ''", "post": true}
+{"fn": "save_to_cache", "args": ["tab\tseparated", "hello world"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'hello world'", "post": true}
+{"fn": "save_to_cache", "args": ["key_name-1", "HELLO"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'HELLO'", "post": true}
+{"fn": "save_to_cache", "args": ["hello world", "tab\tseparated"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'tab\\tseparated'", "post": true}
+{"fn": "save_to_cache", "args": ["./x/**/*.json", "straßea..b"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßea..b'", "post": true}
+{"fn": "save_to_cache", "args": ["a..b", "HELLO"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'HELLO'", "post": true}
+{"fn": "save_to_cache", "args": ["./x/**/*.json", "/x/*"], "error": "FileNotFoundError: [Errno 2] No such file or directory: '/x/*'", "post": true}
+{"fn": "save_to_cache", "args": ["İstanbul{name} has {count} items", "a:b:chello"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a:b:chello'", "post": true}
+{"fn": "save_to_cache", "args": [":", "hello"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'hello'", "post": true}
+{"fn": "save_to_cache", "args": ["l", "İstanbul"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'İstanbul'", "post": true}
+{"fn": "save_to_cache", "args": ["hello world", "Hello World"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'Hello World'", "post": true}
+{"fn": "save_to_cache", "args": [":", "é"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'é'", "post": true}
+{"fn": "save_to_cache", "args": ["a", "HELLO"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'HELLO'", "post": true}
+{"fn": "save_to_cache", "args": ["{name} has {count} items", "src/a/b.tsline1\nline2"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'src/a/b.tsline1\\nline2'", "post": true}
+{"fn": "save_to_cache", "args": ["  padded  ", "  padd"], "error": "FileNotFoundError: [Errno 2] No such file or directory: '  padd'", "post": true}
+{"fn": "save_to_cache", "args": ["trailing.", "line1\nline2"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'line1\\nline2'", "post": true}
+{"fn": "save_to_cache", "args": ["./x/**/*.jsonkey_name-1", "./x/**/*.jsona😀b😀c"], "error": "FileNotFoundError: [Errno 2] No such file or directory: './x/**/*.jsona😀b😀c'", "post": true}
+{"fn": "save_to_cache", "args": ["emoji 👍🏽 mix", "straßeHello World"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßeHello World'", "post": true}
+{"fn": "save_to_cache", "args": ["straße", "tab\tseparated"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'tab\\tseparated'", "post": true}
+{"fn": "save_to_cache", "args": ["{name} has {count} items./x/**/*.json", "a:b:c"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a:b:c'", "post": true}
+{"fn": "save_to_cache", "args": ["./x/**/*.jsontrailing.", "src/a/b.ts"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'src/a/b.ts'", "post": true}
+{"fn": "save_to_cache", "args": ["é", "straßetrailing."], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßetrailing.'", "post": true}
+{"fn": "save_to_cache", "args": ["a😀b😀c", "日本語のテキスト"], "error": "FileNotFoundError: [Errno 2] No such file or directory: '日本語のテキスト'", "post": true}
+{"fn": "save_to_cache", "args": ["﻿bom", "a.b.c"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a.b.c'", "post": true}
+{"fn": "save_to_cache", "args": ["tab\tseparated", "a"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a'", "post": true}
+{"fn": "save_to_cache", "args": ["line1\nline2", "a.b.c"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a.b.c'", "post": true}
+{"fn": "save_to_cache", "args": ["src/a/b.ts:", "a:b:c"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a:b:c'", "post": true}
+{"fn": "save_to_cache", "args": ["line1\nline2", "Hello World"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'Hello World'", "post": true}
+{"fn": "save_to_cache", "args": ["key_name-1a..b", "."], "error": "IsADirectoryError: [Errno 21] Is a directory: '.'", "post": true}
+{"fn": "save_to_cache", "args": ["abc", "a"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a'", "post": true}
+{"fn": "save_to_cache", "args": ["hello world", ".leading"], "error": "FileNotFoundError: [Errno 2] No such file or directory: '.leading'", "post": true}
+{"fn": "save_to_cache", "args": ["ünïcödé", "a..b"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a..b'", "post": true}
+{"fn": "save_to_cache", "args": ["ns:key.path", "emoji 👍🏽 mixa"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'emoji 👍🏽 mixa'", "post": true}
+{"fn": "save_to_cache", "args": [":", "abcé"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'abcé'", "post": true}
+{"fn": "save_to_cache", "args": ["😀./x/**/*.json", "js"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'js'", "post": true}
+{"fn": "save_to_cache", "args": ["m", "﻿bom"], "error": "FileNotFoundError: [Errno 2] No such file or directory: '\\ufeffbom'", "post": true}
+{"fn": "save_to_cache", "args": [":b:", "a:b:c"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a:b:c'", "post": true}
+{"fn": "save_to_cache", "args": ["ΣΊΣΥΦΟΣ", "key_name-1:"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'key_name-1:'", "post": true}
+{"fn": "save_to_cache", "args": [":", "hello world"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'hello world'", "post": true}
+{"fn": "save_to_cache", "args": ["ünïcödéé", "a😀b😀cünïcödé"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a😀b😀cünïcödé'", "post": true}
+{"fn": "save_to_cache", "args": [":", "{name} has {count} items"], "error": "FileNotFoundError: [Errno 2] No such file or directory: '{name} has {count} items'", "post": true}
+{"fn": "save_to_cache", "args": ["é", "hello world"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'hello world'", "post": true}
+{"fn": "save_to_cache", "args": ["ünïcödé", "ΣΊΣΥΦΟΣ"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ΣΊΣΥΦΟΣ'", "post": true}
+{"fn": "save_to_cache", "args": ["a..b", "HELLOa:b:c"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'HELLOa:b:c'", "post": true}
+{"fn": "save_to_cache", "args": ["HELLO", "{name} has {count} items  padded  "], "error": "FileNotFoundError: [Errno 2] No such file or directory: '{name} has {count} items  padded  '", "post": true}
+{"fn": "save_to_cache", "args": ["a", "ns:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ns:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["/", "./x/**/*.json"], "error": "FileNotFoundError: [Errno 2] No such file or directory: './x/**/*.json'", "post": true}
+{"fn": "save_to_cache", "args": ["{name} has {count} items", "a..b"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a..b'", "post": true}
+{"fn": "save_to_cache", "args": ["line1\nline2", "emoji 👍🏽 mix"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'emoji 👍🏽 mix'", "post": true}
+{"fn": "save_to_cache", "args": [".leading", "key_name-1"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'key_name-1'", "post": true}
+{"fn": "save_to_cache", "args": ["ΣΊΣΥΦΟΣ", "ns:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ns:key.path'", "post": true}
+{"fn": "save_to_cache", "args": [":", "  padded  "], "error": "FileNotFoundError: [Errno 2] No such file or directory: '  padded  '", "post": true}
+{"fn": "save_to_cache", "args": ["a.b.cstraße", "straßesrc/a/b.ts"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßesrc/a/b.ts'", "post": true}
+{"fn": "save_to_cache", "args": ["﻿bom", "m"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'm'", "post": true}
+{"fn": "save_to_cache", "args": ["ns:key.path", ""], "error": "FileNotFoundError: [Errno 2] No such file or directory: ''", "post": true}
+{"fn": "save_to_cache", "args": ["a😀b😀c", "key_name-1"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'key_name-1'", "post": true}
+{"fn": "save_to_cache", "args": ["a:b:cünïcödé", "abc"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'abc'", "post": true}
+{"fn": "save_to_cache", "args": [" {count} ", "{name} has {count} items"], "error": "FileNotFoundError: [Errno 2] No such file or directory: '{name} has {count} items'", "post": true}
+{"fn": "save_to_cache", "args": ["ünïcödétab\tseparated", ":"], "error": "FileNotFoundError: [Errno 2] No such file or directory: ':'", "post": true}
+{"fn": "save_to_cache", "args": ["ab", "hello world"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'hello world'", "post": true}
+{"fn": "save_to_cache", "args": [".leading", ".leading"], "error": "FileNotFoundError: [Errno 2] No such file or directory: '.leading'", "post": true}
+{"fn": "save_to_cache", "args": ["abcsrc/a/b.ts", "a/b"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a/b'", "post": true}
+{"fn": "save_to_cache", "args": ["abc", "  padded  "], "error": "FileNotFoundError: [Errno 2] No such file or directory: '  padded  '", "post": true}
+{"fn": "save_to_cache", "args": ["src/a/b.ts", "ab"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ab'", "post": true}
+{"fn": "save_to_cache", "args": ["b:c", "a:b:c"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a:b:c'", "post": true}
+{"fn": "save_to_cache", "args": ["é", "a.b.c"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a.b.c'", "post": true}
+{"fn": "save_to_cache", "args": ["g", ".leading"], "error": "FileNotFoundError: [Errno 2] No such file or directory: '.leading'", "post": true}
+{"fn": "save_to_cache", "args": ["a.b.c", "src/a/b.ts"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'src/a/b.ts'", "post": true}
+{"fn": "save_to_cache", "args": ["  padded  src/a/b.ts", "ns:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ns:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["Hello World", "é"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'é'", "post": true}
+{"fn": "save_to_cache", "args": ["a😀b😀c", "a..b"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a..b'", "post": true}
+{"fn": "save_to_cache", "args": ["Hello World", "abc"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'abc'", "post": true}
+{"fn": "save_to_cache", "args": ["{name} has {count} items", "a..btab\tseparated"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a..btab\\tseparated'", "post": true}
+{"fn": "save_to_cache", "args": [".leading", "é"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'é'", "post": true}
+{"fn": "save_to_cache", "args": ["HELLO", "é.leading"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'é.leading'", "post": true}
+{"fn": "save_to_cache", "args": ["trailing.", "😀"], "error": "FileNotFoundError: [Errno 2] No such file or directory: '😀'", "post": true}
+{"fn": "save_to_cache", "args": ["a😀b😀cHELLO", "ΣΊΣΥΦΟΣhello"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ΣΊΣΥΦΟΣhello'", "post": true}
+{"fn": "save_to_cache", "args": ["ED ", "  padded  "], "error": "FileNotFoundError: [Errno 2] No such file or directory: '  padded  '", "post": true}
+{"fn": "save_to_cache", "args": [".leading", "a😀b😀c"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a😀b😀c'", "post": true}
+{"fn": "save_to_cache", "args": ["emoji 👍🏽 mix", "İstanbulünïcödé"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'İstanbulünïcödé'", "post": true}
+{"fn": "save_to_cache", "args": ["line1\nline2é", ".leading"], "error": "FileNotFoundError: [Errno 2] No such file or directory: '.leading'", "post": true}
+{"fn": "save_to_cache", "args": ["ns:key.path", "ünïcödé﻿bom"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ünïcödé\\ufeffbom'", "post": true}
+{"fn": "save_to_cache", "args": [":", ":"], "error": "FileNotFoundError: [Errno 2] No such file or directory: ':'", "post": true}
+{"fn": "save_to_cache", "args": ["Hello World", "a😀b😀c"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a😀b😀c'", "post": true}
+{"fn": "save_to_cache", "args": ["é", ".leading"], "error": "FileNotFoundError: [Errno 2] No such file or directory: '.leading'", "post": true}
+{"fn": "save_to_cache", "args": ["nb", ":İstanbul"], "error": "FileNotFoundError: [Errno 2] No such file or directory: ':İstanbul'", "post": true}
+{"fn": "save_to_cache", "args": ["ΣΊΣΥΦΟΣ", "  padded  a😀b😀c"], "error": "FileNotFoundError: [Errno 2] No such file or directory: '  padded  a😀b😀c'", "post": true}
+{"fn": "save_to_cache", "args": ["abc", "c"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'c'", "post": true}
+{"fn": "save_to_cache", "args": ["straße", "tab\tseparateda😀b😀c"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'tab\\tseparateda😀b😀c'", "post": true}
+{"fn": "save_to_cache", "args": ["trailing.日本語のテキスト", ""], "error": "FileNotFoundError: [Errno 2] No such file or directory: ''", "post": true}
+{"fn": "save_to_cache", "args": ["tab\tseparatedhello", "a"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a'", "post": true}
+{"fn": "save_to_cache", "args": ["İstanbul", "İstanbul"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'İstanbul'", "post": true}
+{"fn": "save_to_cache", "args": ["a:b:c", "Hello World"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'Hello World'", "post": true}
+{"fn": "save_to_cache", "args": ["HELLO.leading", "a..b"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a..b'", "post": true}
+{"fn": "save_to_cache", "args": ["{name} has {count} items", "src/a/b.tsab"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'src/a/b.tsab'", "post": true}
+{"fn": "save_to_cache", "args": ["abc", "a:b:c"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a:b:c'", "post": true}
+{"fn": "save_to_cache", "args": ["İstanbul", "./x/**/*.json"], "error": "FileNotFoundError: [Errno 2] No such file or directory: './x/**/*.json'", "post": true}
+{"fn": "save_to_cache", "args": ["😀", "a"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a'", "post": true}
+{"fn": "save_to_cache", "args": ["hello world", "İstanbul"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'İstanbul'", "post": true}
+{"fn": "save_to_cache", "args": ["  padded  {name} has {count} items", "  padded  é"], "error": "FileNotFoundError: [Errno 2] No such file or directory: '  padded  é'", "post": true}
+{"fn": "save_to_cache", "args": ["s:key", "ns:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ns:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["key_name-1", "tab\tseparated"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'tab\\tseparated'", "post": true}
+{"fn": "save_to_cache", "args": ["{name} has {count} items", ""], "error": "FileNotFoundError: [Errno 2] No such file or directory: ''", "post": true}
+{"fn": "save_to_cache", "args": ["tab\tseparated", "HELLO"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'HELLO'", "post": true}
+{"fn": "save_to_cache", "args": ["abc", "a..b"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a..b'", "post": true}
+{"fn": "save_to_cache", "args": ["😀", "straße"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straße'", "post": true}
+{"fn": "save_to_cache", "args": ["ab", "ΣΊΣΥΦΟΣ"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ΣΊΣΥΦΟΣ'", "post": true}
+{"fn": "save_to_cache", "args": ["a:b:c  padded  ", "İstanbul"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'İstanbul'", "post": true}
+{"fn": "save_to_cache", "args": ["emoji 👍🏽 mix", "abc"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'abc'", "post": true}
+{"fn": "save_to_cache", "args": ["İstanbula.b.c", "hello worldline1\nline2"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'hello worldline1\\nline2'", "post": true}
+{"fn": "save_to_cache", "args": ["a", "abc"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'abc'", "post": true}
+{"fn": "save_to_cache", "args": ["İstanbul", "hello"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'hello'", "post": true}
+{"fn": "save_to_cache", "args": ["line1\nline2", "😀"], "error": "FileNotFoundError: [Errno 2] No such file or directory: '😀'", "post": true}
+{"fn": "save_to_cache", "args": ["emoji 👍🏽 mix", "a"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a'", "post": true}
+{"fn": "save_to_cache", "args": ["日本語のテキスト./x/**/*.json", "İstanbul"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'İstanbul'", "post": true}
+{"fn": "save_to_cache", "args": ["hello world", "abc"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'abc'", "post": true}
+{"fn": "save_to_cache", "args": ["a😀b😀c😀", "😀"], "error": "FileNotFoundError: [Errno 2] No such file or directory: '😀'", "post": true}
+{"fn": "save_to_cache", "args": ["straße", "İstanbul"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'İstanbul'", "post": true}
+{"fn": "save_to_cache", "args": ["line1\nline2", "./x/**/*.json"], "error": "FileNotFoundError: [Errno 2] No such file or directory: './x/**/*.json'", "post": true}
+{"fn": "save_to_cache", "args": ["﻿bom", "﻿b"], "error": "FileNotFoundError: [Errno 2] No such file or directory: '\\ufeffb'", "post": true}
+{"fn": "save_to_cache", "args": ["a:b:c", "emoji 👍🏽 mix"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'emoji 👍🏽 mix'", "post": true}
+{"fn": "save_to_cache", "args": ["CÖ", "ünïcödé"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ünïcödé'", "post": true}
+{"fn": "save_to_cache", "args": ["straßens:key.path", "a😀b😀c"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a😀b😀c'", "post": true}
+{"fn": "save_to_cache", "args": ["a", "  padded  src/a/b.ts"], "error": "FileNotFoundError: [Errno 2] No such file or directory: '  padded  src/a/b.ts'", "post": true}
+{"fn": "save_to_cache", "args": ["ns:key.path", "emoji 👍🏽 mix"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'emoji 👍🏽 mix'", "post": true}
+{"fn": "save_to_cache", "args": ["./x/**/*.json", "ns:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ns:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["emoji 👍🏽 mix", "src/a/b.ts"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'src/a/b.ts'", "post": true}
+{"fn": "save_to_cache", "args": ["hello", "hello world"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'hello world'", "post": true}
+{"fn": "save_to_cache", "args": ["ABC", "abc"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'abc'", "post": true}
+{"fn": "save_to_cache", "args": ["İstanbul", "  padded  "], "error": "FileNotFoundError: [Errno 2] No such file or directory: '  padded  '", "post": true}
+{"fn": "save_to_cache", "args": ["./x/**/*.json", ""], "error": "FileNotFoundError: [Errno 2] No such file or directory: ''", "post": true}
+{"fn": "save_to_cache", "args": [".leading", "hello worldemoji 👍🏽 mix"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'hello worldemoji 👍🏽 mix'", "post": true}
+{"fn": "save_to_cache", "args": ["tab\tseparatedstraße", "trailing."], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'trailing.'", "post": true}
+{"fn": "save_to_cache", "args": ["emoji 👍🏽 mix", "HELLO"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'HELLO'", "post": true}
+{"fn": "save_to_cache", "args": ["straße", ".leading"], "error": "FileNotFoundError: [Errno 2] No such file or directory: '.leading'", "post": true}
+{"fn": "save_to_cache", "args": ["emoji 👍🏽 mix", "İstanbul"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'İstanbul'", "post": true}
+{"fn": "save_to_cache", "args": ["ünïcödéa.b.c", "B."], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'B.'", "post": true}
+{"fn": "save_to_cache", "args": ["﻿bom", "İstanbul"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'İstanbul'", "post": true}
+{"fn": "save_to_cache", "args": ["a", "key_name-1"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'key_name-1'", "post": true}
+{"fn": "save_to_cache", "args": [":", "ΣΊΣΥΦΟΣ"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ΣΊΣΥΦΟΣ'", "post": true}
+{"fn": "save_to_cache", "args": ["a😀b😀c", "日本語のテキスト  padded  "], "error": "FileNotFoundError: [Errno 2] No such file or directory: '日本語のテキスト  padded  '", "post": true}
+{"fn": "save_to_cache", "args": ["a:b:c", "é"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'é'", "post": true}
+{"fn": "save_to_cache", "args": ["é", "./x/**/*.json"], "error": "FileNotFoundError: [Errno 2] No such file or directory: './x/**/*.json'", "post": true}
+{"fn": "save_to_cache", "args": ["abc", "key_name-1"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'key_name-1'", "post": true}
+{"fn": "save_to_cache", "args": ["hello world", "ab"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ab'", "post": true}
+{"fn": "save_to_cache", "args": ["abc", "line1\nline2trailing."], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'line1\\nline2trailing.'", "post": true}
+{"fn": "save_to_cache", "args": ["a", "tab\tseparated"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'tab\\tseparated'", "post": true}
+{"fn": "save_to_cache", "args": ["hello world", "ns:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ns:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["abİstanbul", "HELLO"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'HELLO'", "post": true}
+{"fn": "save_to_cache", "args": ["HELLO", "straße"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straße'", "post": true}
+{"fn": "save_to_cache", "args": ["a:b:cünïcödé", "ns:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ns:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["HELLO", "a:b:c"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a:b:c'", "post": true}
+{"fn": "save_to_cache", "args": ["a:b:c", ":"], "error": "FileNotFoundError: [Errno 2] No such file or directory: ':'", "post": true}
+{"fn": "save_to_cache", "args": ["line1\nline2", "src/a/b.ts"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'src/a/b.ts'", "post": true}
+{"fn": "save_to_cache", "args": ["straße", "src/a/b.ts"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'src/a/b.ts'", "post": true}
+{"fn": "save_to_cache", "args": ["Hello World", "ELLO"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ELLO'", "post": true}
+{"fn": "save_to_cache", "args": ["héllo wörld", "straßens:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßens:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["👍🏽 thumbs", "straßens:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßens:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["日本語", "straßens:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßens:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["", "straßens:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßens:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["é", "straßens:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßens:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["İstanbul", "straßens:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßens:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["straße", "straßens:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßens:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["ılık ırmak", "straßens:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßens:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["👨‍👩‍👧 family", "straßens:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßens:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["a b", "straßens:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßens:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["ΣΊΣΥΦΟΣ", "straßens:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßens:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["a😀b", "straßens:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßens:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["﻿bom", "straßens:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßens:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["a²b x½ y①", "straßens:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßens:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["aⅠb Ⅻ", "straßens:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßens:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["a𐐀b 𝐀bc", "straßens:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßens:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["कि ٣٤", "straßens:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßens:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["Iı İi", "straßens:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßens:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["K K k", "straßens:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßens:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["ſ s S", "straßens:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßens:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["x‍y 👨‍👩‍👧", "straßens:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßens:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["a b c　d", "straßens:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßens:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["١٢٣ ٤٥", "straßens:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßens:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["𝟘𝟙 ²³", "straßens:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßens:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["snake_case foo-bar o'neil", "straßens:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßens:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["ǅungla Ǆ", "straßens:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßens:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["one\r\ntwo threefour", "straßens:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßens:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["café café", "straßens:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßens:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["ΣΑΣ σας ς", "straßens:key.path"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straßens:key.path'", "post": true}
+{"fn": "save_to_cache", "args": ["a..b", "héllo wörld"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'héllo wörld'", "post": true}
+{"fn": "save_to_cache", "args": ["a..b", "👍🏽 thumbs"], "error": "FileNotFoundError: [Errno 2] No such file or directory: '👍🏽 thumbs'", "post": true}
+{"fn": "save_to_cache", "args": ["a..b", "日本語"], "error": "FileNotFoundError: [Errno 2] No such file or directory: '日本語'", "post": true}
+{"fn": "save_to_cache", "args": ["a..b", "é"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'é'", "post": true}
+{"fn": "save_to_cache", "args": ["a..b", "İstanbul"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'İstanbul'", "post": true}
+{"fn": "save_to_cache", "args": ["a..b", "straße"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'straße'", "post": true}
+{"fn": "save_to_cache", "args": ["a..b", "ılık ırmak"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ılık ırmak'", "post": true}
+{"fn": "save_to_cache", "args": ["a..b", "👨‍👩‍👧 family"], "error": "FileNotFoundError: [Errno 2] No such file or directory: '👨\\u200d👩\\u200d👧 family'", "post": true}
+{"fn": "save_to_cache", "args": ["a..b", "a b"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a\\xa0b'", "post": true}
+{"fn": "save_to_cache", "args": ["a..b", "ΣΊΣΥΦΟΣ"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ΣΊΣΥΦΟΣ'", "post": true}
+{"fn": "save_to_cache", "args": ["a..b", "a😀b"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a😀b'", "post": true}
+{"fn": "save_to_cache", "args": ["a..b", "﻿bom"], "error": "FileNotFoundError: [Errno 2] No such file or directory: '\\ufeffbom'", "post": true}
+{"fn": "save_to_cache", "args": ["a..b", "a²b x½ y①"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a²b x½ y①'", "post": true}
+{"fn": "save_to_cache", "args": ["a..b", "aⅠb Ⅻ"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'aⅠb Ⅻ'", "post": true}
+{"fn": "save_to_cache", "args": ["a..b", "a𐐀b 𝐀bc"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a𐐀b 𝐀bc'", "post": true}
+{"fn": "save_to_cache", "args": ["a..b", "कि ٣٤"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'कि ٣٤'", "post": true}
+{"fn": "save_to_cache", "args": ["a..b", "Iı İi"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'Iı İi'", "post": true}
+{"fn": "save_to_cache", "args": ["a..b", "K K k"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'K K k'", "post": true}
+{"fn": "save_to_cache", "args": ["a..b", "ſ s S"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ſ s S'", "post": true}
+{"fn": "save_to_cache", "args": ["a..b", "x‍y 👨‍👩‍👧"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'x\\u200dy 👨\\u200d👩\\u200d👧'", "post": true}
+{"fn": "save_to_cache", "args": ["a..b", "a b c　d"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'a\\xa0b\\u2009c\\u3000d'", "post": true}
+{"fn": "save_to_cache", "args": ["a..b", "١٢٣ ٤٥"], "error": "FileNotFoundError: [Errno 2] No such file or directory: '١٢٣ ٤٥'", "post": true}
+{"fn": "save_to_cache", "args": ["a..b", "𝟘𝟙 ²³"], "error": "FileNotFoundError: [Errno 2] No such file or directory: '𝟘𝟙 ²³'", "post": true}
+{"fn": "save_to_cache", "args": ["a..b", "snake_case foo-bar o'neil"], "error": "FileNotFoundError: [Errno 2] No such file or directory: \"snake_case foo-bar o'neil\"", "post": true}
+{"fn": "save_to_cache", "args": ["a..b", "ǅungla Ǆ"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ǅungla Ǆ'", "post": true}
+{"fn": "save_to_cache", "args": ["a..b", "one\r\ntwo threefour"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'one\\r\\ntwo\\u2028three\\x85four'", "post": true}
+{"fn": "save_to_cache", "args": ["a..b", "café café"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'café café'", "post": true}
+{"fn": "save_to_cache", "args": ["a..b", "ΣΑΣ σας ς"], "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ΣΑΣ σας ς'", "post": true}
+{"fn": "enforce_cache_limits", "args": [], "ok": null, "post": true}
+{"fn": "get_cache_stats", "args": [], "ok": {"files": 0, "size_mb": {"$float": "0.0"}}, "post": true}
