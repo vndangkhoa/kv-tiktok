@@ -66,3 +66,8 @@ backend/rust/.app-record/
 backend/rust/.rust-anything/
 backend/config.json
 
+# BLA Counter-REA hardening artifacts
+.bla-hardened/
+.blarc
+*.bla-manifest.json
+

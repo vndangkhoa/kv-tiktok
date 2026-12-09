@@ -1,30 +1,76 @@
 # Build Stage for Frontend
-FROM --platform=linux/amd64 node:18-alpine AS frontend-build
+FROM node:18-alpine AS frontend-build
 WORKDIR /app/frontend
 COPY frontend/package*.json ./
 RUN npm ci
 COPY frontend/ ./
 RUN npm run build
 
-# Build Stage for Pure Rust Backend
-FROM --platform=linux/amd64 rust:bookworm AS rust-build
+# Build Stage for Pure Rust Backend (with compile-time bla_shield + stripped symbols)
+FROM rust:bookworm AS rust-build
 WORKDIR /build
 COPY backend/rust/ ./backend/rust/
 WORKDIR /build/backend/rust/app
 RUN cargo build --release --locked || cargo build --release
 
+# BLA Counter-REA Hardening Stage (frontend dist + native ELF binary)
+FROM node:22-alpine AS bla-builder
+WORKDIR /opt/bla
+RUN npm install --no-audit --no-fund bla-agents@3.8.3
+
+WORKDIR /build
+COPY bla.config.json /build/bla.config.json
+COPY --from=frontend-build /app/frontend/dist /build/frontend-dist
+COPY --from=rust-build /build/backend/rust/app/target/release/uvicorn /build/kv-tiktok
+
+RUN SEED=$(node -e "console.log(JSON.parse(require('fs').readFileSync('/build/bla.config.json','utf8')).seed)") \
+  && /opt/bla/node_modules/.bin/bla harden /build/frontend-dist \
+    --intensity bankrupt \
+    --seed "$SEED" \
+    --weave-decoys \
+    --json > /tmp/bla-frontend-report.json \
+  && node -e "const r=JSON.parse(require('fs').readFileSync('/tmp/bla-frontend-report.json','utf8')); if(!r.overallSuccess||r.failedCount!==0){console.error(r);process.exit(1);} console.log('[BLA Frontend]', 'hardened='+r.hardenedCount, 'failed='+r.failedCount);" \
+  && cp -a /build/frontend-dist /build/frontend-dist-out \
+  && if [ -d /build/frontend-dist/.bla-hardened ]; then cp -a /build/frontend-dist/.bla-hardened/. /build/frontend-dist-out/; fi \
+  && rm -rf /build/frontend-dist-out/.bla-hardened \
+  && /opt/bla/node_modules/.bin/bla protect /build/kv-tiktok \
+    -o /build/kv-tiktok.bla \
+    --intensity bankrupt \
+    --seed "$SEED" \
+    --json > /tmp/bla-bin-report.json \
+  && test -s /build/kv-tiktok.bla \
+  && chmod +x /build/kv-tiktok.bla \
+  && node -e "const r=JSON.parse(require('fs').readFileSync('/tmp/bla-bin-report.json','utf8')); const a=r.afterAudit||r.verification||{}; const est=a.agentEstimates?.[0]||{}; console.log('[BLA Binary]', 'verdict='+(est.outcomeVerdict||'protected'), 'tokens='+(est.estimatedInputTokens||0), 'headline='+(a.headlineWarning||'ok'));"
+
 # Minimal Runtime Stage (no Python, no Playwright, no Chromium)
-FROM --platform=linux/amd64 debian:bookworm-slim
+FROM debian:bookworm-slim
 RUN apt-get update \
     && apt-get install -y --no-install-recommends ca-certificates curl \
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app
-COPY --from=rust-build /build/backend/rust/app/target/release/uvicorn /usr/local/bin/kv-tiktok
-COPY --from=frontend-build /app/frontend/dist /app/frontend/dist
+COPY --from=bla-builder /build/kv-tiktok.bla /usr/local/bin/kv-tiktok
+COPY --from=bla-builder /build/frontend-dist-out /app/frontend/dist
 
 ENV PORT=8002
 ENV FRONTEND_DIR=/app/frontend/dist
 EXPOSE 8002
+
+RUN PORT=18002 /usr/local/bin/kv-tiktok >/tmp/smoke.log 2>&1 & \
+    PID=$!; \
+    OK=0; \
+    for i in $(seq 1 50); do \
+      if curl -fsS http://127.0.0.1:18002/health | grep -q '"ok"'; then \
+        OK=1; break; \
+      fi; \
+      sleep 0.2; \
+    done; \
+    if [ "$OK" -ne 1 ]; then cat /tmp/smoke.log; kill $PID || true; exit 1; fi; \
+    curl -fsS http://127.0.0.1:18002/ | grep -q 'id="root"'; \
+    curl -fsS http://127.0.0.1:18002/api/config | grep -q 'proxy_mode'; \
+    kill $PID; \
+    wait $PID || true; \
+    rm -rf /tmp/smoke.log /app/config.json /tmp/kv_tiktok_cache; \
+    echo "[BLA Runtime Smoke OK]"
 
 CMD ["/usr/local/bin/kv-tiktok"]

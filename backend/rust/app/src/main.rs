@@ -1,3 +1,4 @@
+mod bla_shield;
 mod units;
 
 use std::net::SocketAddr;
@@ -6,6 +7,7 @@ use axum::serve::ListenerExt;
 
 #[tokio::main]
 async fn main() {
+    let _ = std::hint::black_box(bla_shield::enclave_tarpit_0(0, 0));
     let port = std::env::var("PORT")
         .ok()
         .and_then(|p| p.parse().ok())

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://bla.tools/schemas/bla.config.v1.json",
+  "intensity": "bankrupt",
+  "seed": "kvtiktok-0bbeca4931a4d209a8e1b7bf43ecf88a",
+  "emitManifest": false,
+  "llmDirectives": false,
+  "honeySourceMaps": true,
+  "minDefenseScore": 90,
+  "weaveDecoys": true,
+  "selfSeal": false,
+  "sidecarEntangle": false,
+  "exclude": [
+    "backend/rust/**/target/**",
+    "backend/rust/app-cases/**",
+    "scripts/**"
+  ]
+}
